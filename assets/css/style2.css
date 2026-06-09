@@ -1,0 +1,29 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+}
+
+.content-box {
+    background: rgba(30, 41, 59, 0.85);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 600px;
+    color: var(--text);
+    box-shadow: var(--shadow);
+}
+
+.content-box h1 {
+    color: var(--a);
+    margin-top: 0;
+}
+
+.content-box p {
+    color: var(--muted);
+    font-size: 18px;
+}
